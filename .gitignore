@@ -1,0 +1,10 @@
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Node（当前无第三方依赖，预留）
+node_modules/

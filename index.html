@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>股海星图（Guhai Atlas）— 平台 + 插件的 A 股投资研究工作台</title>
+  <meta name="description" content="股海星图（Guhai Atlas）是面向 A 股投资者的平台 + 插件研究工作台。集原著缠论、摩尔缠论、龙头主力操盘术、盘面情绪、AI 深度研报、20 年全历史牛熊回测、14:30 策略账本与通达信无缝内嵌于一体，提供通达信定制版面下载与完整上手教程。">
+  <meta name="keywords" content="股海星图,Guhai Atlas,A股研究工作台,通达信内嵌,通达信定制版面,原著缠论,摩尔缠论,龙头主力操盘术,股票回测,20年牛熊回测,情绪九格,产业链研究,积木策略">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.guhaivip.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="股海星图（Guhai Atlas）">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://www.guhaivip.com/">
+  <meta property="og:title" content="股海星图（Guhai Atlas）— 平台 + 插件的 A 股投资研究工作台">
+  <meta property="og:description" content="原著缠论、摩尔缠论、龙头主力操盘术、盘面情绪、AI 深度研报、20 年牛熊标准回测与通达信定制版面下载及内嵌教程。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="股海星图（Guhai Atlas）— 平台 + 插件的 A 股投资研究工作台">
+  <meta name="twitter:description" content="平台 + 插件的 A 股投资研究工作台，支持多端同步与通达信定制版面 30 秒导入。">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- SEO_JSONLD_START -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "股海星图（Guhai Atlas）",
+        "url": "https://www.guhaivip.com/",
+        "inLanguage": "zh-CN",
+        "description": "平台 + 插件的 A 股投资研究工作台与算法运行平台"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "股海星图（Guhai Atlas）",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web, Windows (通达信内嵌), Android PWA, iOS PWA",
+        "url": "https://www.guhaivip.com/",
+        "description": "将原著缠论、摩尔缠论、龙头主力操盘术、盘面情绪、AI 深度研报与 20 年全历史牛熊回测解耦为独立插件的 A 股投资研究工作台，支持通达信内置浏览器双向联动。"
+      },
+      {
+        "@type": "HowTo",
+        "name": "通达信导入股海星图定制版面教程",
+        "description": "下载 ghxt.sp 定制版面文件并在通达信版面管理器中导入，30 秒完成 16 单元同屏联动配置。",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "下载版面文件到本地电脑",
+            "text": "点击上方按钮下载 ghxt.sp（主线路），建议同时下载 ghxt备用.sp（备用线路）保存到桌面或容易找到的文件夹，无需解压。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "打开通达信 → 进入「版面管理器」",
+            "text": "启动通达信电脑客户端，在顶部菜单依次点击「功能」→「定制版面」→「版面管理器」。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "点击「导入版面」并选中下载的 .sp 文件",
+            "text": "在版面管理器窗口右侧点击「导入版面」，选择刚刚下载的 ghxt.sp 确认导入（重复一次即可把 ghxt备用.sp 也导入列表）。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "打开「股海星图」版面并首次登录账号",
+            "text": "在定制版面列表中双击「股海星图」即可进入完整 16 单元界面。首次打开时股海星图窗格会提示登录，登录一次你的账号后自动返回当前股票并保持登录态。"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "即刻体验切股秒联与自定义微调",
+            "text": "在左侧自选股或通达信任意位置切换股票，股海星图主图都会 ≤ 1 秒同步刷新并自动适配通达信黑/白皮肤。若想调整窗格大小，拖动分隔线后按 Ctrl + S 即可保存。"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "通达信内嵌窗口支持双向联动吗？会不会卡顿或变形？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "支持双向联动。在通达信里切换股票，内嵌窗口通过轻量入口直接拉取 K 线与算法图层，≤ 1 秒出图且无冗余外壳闪烁；在工作台列表或选股结果里点股票，也会通过通达信内置的 TDXQuery / treeid 协议同步切换通达信主窗口。前端专门做了 Chromium 81 双目标构建与真实浏览器截图门禁，确保老内核下依然清晰不乱码。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "在网页端调好的均线和缠论图层，通达信和手机端会自动同步吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "会的。图表设置（均线周期与颜色、布林带、副图指标、原著缠论/摩尔缠论/龙头操盘术图层开关与显示细节）以及主题、涨跌色、持仓、观察池全部按账号实时同步。在任意一端修改后，其他在线设备自动更新。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "之前老版本在通达信配好的旧链接（带 tdx=1）还能直接用吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "完全兼容。系统在页面入口自动识别旧版带 tdx=1、code、sc 的链接并无感重定向到新版轻量图表入口（/tdx），原有配置无需大改；如果想体验自动跟随通达信黑白皮肤，按上方「通达信内嵌教程」更新为新版网址即可。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI 类研究插件可以使用我自己的大模型 API 吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。在工作台「账号与设备 → AI 模型密钥」中，支持自由填写任意 OpenAI 兼容的接口地址、模型名称与 API Key，配置后系统会自动列出可用模型，供「公司研究·AI 深度版」「产业链研究」「重组拆解」「AI 持仓诊断」直接调用。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "策略回测为什么强调 20 年全历史和「14:30 定格」规则？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "只看近一两年行情容易陷入局部过拟合。股海星图内置 2005 年起含 314 只已退市股票的完整日线面板库，自动按上证指数 20% 规则拆分牛市、熊市、震荡与 4 大历史压力区间；并统一采用每个交易日 14:30 先卖后买当天成交的规则，使历史回测与上架后的实盘模拟账本口径一致、可对照验证。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "股海星图支持绑定券商实盘自动下单吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不支持。股海星图定位于「投资研究工具与算法运行平台」，不接入任何券商实盘交易通道，不代用户下单。所有策略账本、买卖点标注与诊断结果仅作研究记录与算法验证参考，投资决策与交易执行完全由用户自主完成。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- SEO_JSONLD_END -->
+</head>
+<body>
+
+  <!-- ==================== 顶部导航栏 ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="股海星图首页">
+        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="var(--brand)"/>
+          <path d="M12 46 25 30l10 8 17-20" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="25" cy="30" r="4.5" fill="#ffffff"/>
+          <circle cx="35" cy="38" r="4.5" fill="#ffffff"/>
+          <circle cx="52" cy="18" r="5.5" fill="#ffd5da"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">股海星图</span>
+          <span class="brand-en">GUHAI ATLAS</span>
+        </span>
+      </a>
+
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#plugins">插件生态</a></li>
+          <li><a href="#strategy">策略与回测</a></li>
+          <li><a href="#guide">使用说明</a></li>
+          <li><a href="#tdx-guide">通达信教程</a></li>
+          <li><a href="#developers">创作者</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-toggle-updown title="切换红涨绿跌 / 绿涨红跌">
+          <span class="updown-dot"><i class="dot-up"></i><i class="dot-dn"></i></span>
+          <span class="btn-lbl" data-updown-label>红涨绿跌</span>
+        </button>
+        <button type="button" class="icon-btn" data-toggle-theme title="切换暗色 / 亮色主题">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="btn-lbl" data-theme-label>亮色</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="https://gp.guhaivip.com" target="_blank" rel="noopener">
+          <span>进入工作台</span>
+          <svg class="btn-icon-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 移动端折叠导航 -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#features">核心能力</a>
+    <a href="#plugins">插件生态</a>
+    <a href="#strategy">策略与回测</a>
+    <a href="#guide">使用说明</a>
+    <a href="#tdx-guide">通达信教程</a>
+    <a href="#developers">创作者</a>
+    <a href="#faq">常见问题</a>
+    <div class="mobile-nav-actions">
+      <button type="button" class="icon-btn" data-toggle-updown>
+        <span class="updown-dot"><i class="dot-up"></i><i class="dot-dn"></i></span>
+        <span data-updown-label>红涨绿跌</span>
+      </button>
+      <button type="button" class="icon-btn" data-toggle-theme>切换 <span data-theme-label style="margin-left:3px;">亮色</span></button>
+      <a class="btn btn-primary btn-sm" href="https://gp.guhaivip.com" target="_blank" rel="noopener">进入工作台 →</a>
+    </div>
+  </div>
+
+  <!-- ==================== Hero 主视觉 + 交互式工作台实景 ==================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            平台 + 插件架构 · 覆盖全 A 股 5,895+ 标的与 20 年全历史底座
+          </div>
+          <h1>
+            平台 + 插件的<br>
+            <span class="hl">A 股投资研究</span>工作台
+          </h1>
+          <p class="hero-lead">
+            股海星图（Guhai Atlas）将多周期 K 线结构算法、盘面情绪、AI 深度研报与 20 年牛熊标准回测解耦为独立插件。<strong>安装即功能</strong>，多端数据实时同步，并为通达信内置浏览器深度专项优化。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="https://gp.guhaivip.com" target="_blank" rel="noopener">
+              <span>立即进入工作台</span>
+              <svg class="btn-icon-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-lg" href="#tdx-guide">通达信版面下载与教程</a>
+            <a class="btn btn-lg" href="#guide">快速上手指南</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-chip">
+              <div class="metric-val tnum">5,895<span>+</span></div>
+              <div class="metric-lbl">全 A 股覆盖（含 314 只退市股）</div>
+            </div>
+            <div class="metric-chip">
+              <div class="metric-val tnum">2.2<span>秒</span></div>
+              <div class="metric-lbl">20 年全历史标准回测实测耗时</div>
+            </div>
+            <div class="metric-chip">
+              <div class="metric-val tnum">≤ 1<span>秒</span></div>
+              <div class="metric-lbl">通达信切股轻量入口极速出图</div>
+            </div>
+            <div class="metric-chip">
+              <div class="metric-val tnum">2,000<span>+</span></div>
+              <div class="metric-lbl">单机并发 SSE 实时推送压测达标</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 交互式星图工作台实景预览 -->
+        <div class="workbench-frame" aria-label="股海星图工作台交互式实景预览">
+          <div class="wb-topbar">
+            <div class="wb-win-left">
+              <div class="wb-dots"><i></i><i></i><i></i></div>
+              <span class="wb-url" id="wbUrlText">gp.guhaivip.com/#/chart?code=600519&amp;period=1d</span>
+              <span class="wb-sample-badge">设计稿 · 示例数据</span>
+            </div>
+            <div class="wb-tabs" role="tablist">
+              <button type="button" class="wb-tab active" data-wb-tab="kline" role="tab">K 线与算法图层</button>
+              <button type="button" class="wb-tab" data-wb-tab="decision" role="tab">今日决策看板</button>
+              <button type="button" class="wb-tab" data-wb-tab="strategy" role="tab">策略 14:30 战绩</button>
+            </div>
+          </div>
+
+          <div class="wb-body">
+            <!-- 动态侧栏模拟 -->
+            <aside class="wb-sidebar" aria-label="工作台导航示意">
+              <div>
+                <div class="wb-nav-group">
+                  <div class="wb-nav-title"><i style="background:var(--brand);"></i>今日总览</div>
+                  <button type="button" class="wb-nav-item" data-wb-nav="decision">
+                    <span>今日决策</span><span class="mini-tag">插件</span>
+                  </button>
+                </div>
+                <div class="wb-nav-group">
+                  <div class="wb-nav-title"><i style="background:var(--dom-create);"></i>策略与创作</div>
+                  <button type="button" class="wb-nav-item" data-wb-nav="strategy">
+                    <span>策略中心</span><span class="mini-tag">14:30</span>
+                  </button>
+                  <button type="button" class="wb-nav-item" data-wb-jump="kline">
+                    <span>指标中心</span><span class="mini-tag">公式</span>
+                  </button>
+                </div>
+                <div class="wb-nav-group">
+                  <div class="wb-nav-title"><i style="background:var(--dom-trade);"></i>交易管理</div>
+                  <button type="button" class="wb-nav-item active" data-wb-nav="kline">
+                    <span>多周期 K 线</span><span class="mini-tag">全周期</span>
+                  </button>
+                  <button type="button" class="wb-nav-item" data-wb-jump="decision">
+                    <span>持仓与价位</span><span class="mini-tag">同步</span>
+                  </button>
+                </div>
+                <div class="wb-nav-group">
+                  <div class="wb-nav-title"><i style="background:var(--dom-research);"></i>研究中心</div>
+                  <button type="button" class="wb-nav-item" data-wb-jump="decision">
+                    <span>公司研究 · 产业链</span><span class="mini-tag">AI</span>
+                  </button>
+                </div>
+              </div>
+              <div class="wb-side-foot">
+                <strong>安装即功能</strong>
+                侧栏由已装插件动态生成，支持自由开关图层与多端同步。
+              </div>
+            </aside>
+
+            <!-- 主工作区 -->
+            <div class="wb-main">
+              <!-- Tab 1: 交互式 K 线画布 -->
+              <div class="wb-pane active" data-wb-pane="kline">
+                <div class="kline-head">
+                  <div class="stock-meta">
+                    <span class="stock-name">星图示例标的</span>
+                    <span class="stock-code">SH600519 · 示例序列</span>
+                    <span class="stock-price tnum rise" id="demoStockPrice">--</span>
+                    <span class="stock-chg tnum" id="demoStockChg">--</span>
+                  </div>
+                  <div class="kline-controls">
+                    <div class="seg-group" aria-label="切换周期">
+                      <button type="button" class="seg-btn active" data-period="1d">日线</button>
+                      <button type="button" class="seg-btn" data-period="1w">周线</button>
+                      <button type="button" class="seg-btn" data-period="30m">30分</button>
+                    </div>
+                    <div class="layer-toggles" aria-label="开关算法图层">
+                      <button type="button" class="layer-pill active" data-layer="chan"><i style="background:var(--chan-stroke);"></i>原著缠论</button>
+                      <button type="button" class="layer-pill active" data-layer="moer"><i style="background:var(--rise);"></i>摩尔买卖点</button>
+                      <button type="button" class="layer-pill active" data-layer="cps"><i style="background:var(--gold);"></i>龙头操盘术</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="canvas-wrap">
+                  <div class="kline-hud" id="klineHud"></div>
+                  <canvas id="klineCanvas" aria-label="交互式 K 线与缠论结构演示图"></canvas>
+                </div>
+
+                <div class="kline-foot">
+                  <div class="kline-legend">
+                    <span><i style="background:var(--ma-1);"></i>MA5</span>
+                    <span><i style="background:var(--ma-2);"></i>MA20</span>
+                    <span><i style="background:var(--chan-stroke);"></i>缠论笔 / 虚线未完</span>
+                    <span><i style="background:var(--chan-center-line);"></i>笔中枢</span>
+                    <span><i style="background:var(--gold);"></i>龙头启动 / 本周候选?</span>
+                  </div>
+                  <span>移动光标体验自由十字线与轴线读数 · 点击上方按钮实时切换图层</span>
+                </div>
+              </div>
+
+              <!-- Tab 2: 今日决策看板 -->
+              <div class="wb-pane" data-wb-pane="decision">
+                <div class="decision-grid">
+                  <div class="tone-card tone-primary">
+                    <h4>
+                      <span>今日结论卡 · 市场择时与仓位指令</span>
+                      <span class="tag tag-brand">primary 结论角色</span>
+                    </h4>
+                    <p>
+                      上证指数站稳中期结构支撑，情绪温度回升至温和修复区，主线聚焦算力光模块与低空产业链。建议维持 <strong>50%–65%</strong> 中性偏积极仓位，优先跟踪次级别回调企稳的「进二 / 进三」结构，回避高位放量滞涨与拥挤度过热方向。
+                    </p>
+                  </div>
+
+                  <div class="tone-card tone-info">
+                    <h4>
+                      <span>指数与宏观四格</span>
+                      <span class="tag tag-info">info 数据事实</span>
+                    </h4>
+                    <div class="mini-indices">
+                      <div class="mini-idx"><div><strong>上证指数</strong><span class="tnum">3,386.42</span></div><span class="tnum rise">+0.84%</span></div>
+                      <div class="mini-idx"><div><strong>创业板指</strong><span class="tnum">2,248.15</span></div><span class="tnum rise">+1.42%</span></div>
+                      <div class="mini-idx"><div><strong>沪深 300</strong><span class="tnum">3,962.08</span></div><span class="tnum rise">+0.71%</span></div>
+                      <div class="mini-idx"><div><strong>中证 1000</strong><span class="tnum">6,184.90</span></div><span class="tnum fall">-0.26%</span></div>
+                    </div>
+                  </div>
+
+                  <div class="tone-card tone-calm">
+                    <h4>
+                      <span>情绪九格定位（盘中实时估算）</span>
+                      <span class="tag tag-calm">calm 方向计划</span>
+                    </h4>
+                    <div class="mood-nine">
+                      <div class="mood-cell">强趋势 · 冰点</div>
+                      <div class="mood-cell hit">强趋势 · 修复 ✓</div>
+                      <div class="mood-cell">强趋势 · 高潮</div>
+                      <div class="mood-cell">震荡 · 冰点</div>
+                      <div class="mood-cell">震荡 · 轮动</div>
+                      <div class="mood-cell">震荡 · 过热</div>
+                      <div class="mood-cell">弱势 · 退潮</div>
+                      <div class="mood-cell">弱势 · 反抽</div>
+                      <div class="mood-cell">弱势 · 诱多</div>
+                    </div>
+                  </div>
+
+                  <div class="tone-card tone-warn">
+                    <h4>
+                      <span>持仓防守与风控预警</span>
+                      <span class="tag tag-warn">warn 风险提醒</span>
+                    </h4>
+                    <p>
+                      持仓卖出提醒按 30 分钟节点巡检：当前 1 只观察标的接近前高压力区，已挂起日线收盘止损保护线；跌停风险池 9 家，较昨日收窄，注意防范业绩预告下修板块的流动性波动。
+                    </p>
+                  </div>
+
+                  <div class="tone-card tone-ai">
+                    <h4>
+                      <span>产业链 · 业务纯度取证</span>
+                      <span class="tag tag-ai">ai 研究摘要</span>
+                    </h4>
+                    <p>
+                      已核对光模块主营构成与合同负债：核心环节 6 家、高弹性 4 家，剔除 12 家纯概念标的，点击进入九章取证报告。
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab 3: 策略 14:30 战绩 -->
+              <div class="wb-pane" data-wb-pane="strategy">
+                <div class="equity-top">
+                  <div class="eq-stat">
+                    <div class="k">开账以来实盘收益</div>
+                    <div class="v tnum rise">+18.64%</div>
+                  </div>
+                  <div class="eq-stat">
+                    <div class="k">同期超额（对沪深300）</div>
+                    <div class="v tnum rise">+11.20%</div>
+                  </div>
+                  <div class="eq-stat">
+                    <div class="k">20 年标准回测年化</div>
+                    <div class="v tnum rise">+21.35%</div>
+                  </div>
+                  <div class="eq-stat">
+                    <div class="k">最大回撤 / 已平仓胜率</div>
+                    <div class="v tnum">16.8% / 62.4%</div>
+                  </div>
+                </div>
+
+                <div class="equity-canvas-wrap">
+                  <canvas id="equityCanvas" aria-label="策略回测段与实盘账本段收益曲线示例"></canvas>
+                </div>
+
+                <div class="rebalance-bar">
+                  <div>
+                    <strong style="color:var(--text);">14:30 统一定格调仓规则：</strong>
+                    先卖后买、当天成交、100 万共享模拟账本；回测段写定不改，实盘段每日 19:30 自动拼接。
+                  </div>
+                  <span class="tag tag-calm">14:40 前准点推送调仓明细</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 核心能力 ==================== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker"><i></i>CORE ARCHITECTURE</div>
+          <h2>为什么重新设计为「平台 + 插件」？</h2>
+          <p>
+            告别传统交易软件的界面臃肿、功能写死与兼容脆断。股海星图把数据底座、图表内核、权限控制与业务算法彻底解耦，让每一项能力都像积木一样清晰可控。
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <div class="pillar-bar" style="background:var(--dom-trade);"></div>
+            <div class="pillar-head">
+              <h3>安装即功能，界面为你而生</h3>
+              <span class="tag tag-info">动态工作台</span>
+            </div>
+            <p>
+              平台提供开箱即用的行情、K 线、持仓与观察池基础底座；其余算法、盘面、研究工具均以插件形态按需装配——未安装的插件不会在界面与接口中占据半寸空间。
+            </p>
+            <ul class="pillar-list">
+              <li>全周期 K 线（季/月/周/日/30m/5m）</li>
+              <li>常用指标 MA / MACD / KDJ / BOLL / RSI</li>
+              <li>持仓台账、观察池与主题自建池</li>
+              <li>自动解析插件依赖与动态导航</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-bar" style="background:var(--dom-market);"></div>
+            <div class="pillar-head">
+              <h3>20 年全历史无幸存者偏差底座</h3>
+              <span class="tag tag-warn">数据严谨</span>
+            </div>
+            <p>
+              自建列式内存映射面板库，完整收录 2005 年 1 月起 5,300+ 交易日全市场日线与 314 只已退市股票。财报严格按真实公告日次日生效，杜绝「事后诸葛亮」。
+            </p>
+            <ul class="pillar-list">
+              <li>5,895+ 沪深京 A 股全历史覆盖</li>
+              <li>后复权仅依赖当时已有除权信息</li>
+              <li>「确认后改写」结构采用截断重算</li>
+              <li>数据缺失明确报错，绝不冒充旧数</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-bar" style="background:var(--dom-research);"></div>
+            <div class="pillar-head">
+              <h3>纯程序精确取证 × AI 深度写作</h3>
+              <span class="tag tag-ai">人机协同</span>
+            </div>
+            <p>
+              盘面情绪、结构画线、消息面归类坚持纯程序零延迟执行；深度投研则由程序先算清财务排雷、业务纯度与估值分位，再交由大模型撰写结构化报告。
+            </p>
+            <ul class="pillar-list">
+              <li>程序核对全部财务数字与公司名</li>
+              <li>产业链自动测算主营「业务纯度」</li>
+              <li>支持平台内置模型灵活调用</li>
+              <li>自由接入个人 OpenAI 兼容 API</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-bar" style="background:var(--dom-create);"></div>
+            <div class="pillar-head">
+              <h3>统一视觉规范与千人级工程架构</h3>
+              <span class="tag tag-calm">高可用</span>
+            </div>
+            <p>
+              全站与所有插件强制共用同一套设计令牌与组件库，按内容角色着色；Docker 多进程网关配独立计算池与 Redis 队列，兼顾高并发响应与算法安全保护。
+            </p>
+            <ul class="pillar-list">
+              <li>亮暗双主题 + 涨跌色独立令牌</li>
+              <li>核心算法全在服务端运行不泄露</li>
+              <li>单机 2,000 路 SSE 推送压测达标</li>
+              <li>全自动金样逐字节一致性校验</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 插件生态矩阵 ==================== -->
+    <section class="section section-alt" id="plugins">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker"><i></i>PLUGIN ECOSYSTEM</div>
+          <h2>26 款精选插件，覆盖研判全链路</h2>
+          <p>
+            从缠论 / 摩尔缠论 / 龙头操盘术多周期画线，到盘面情绪、主力资金、AI 产业链与持仓防守提醒，全部严格声明风险分级，点击任意卡片可查看适用周期、工作台呈现位置与依赖关系。
+          </p>
+        </div>
+
+        <div class="plugin-toolbar">
+          <div class="filter-tabs" id="pluginCatTabs" role="tablist" aria-label="按板块筛选插件"></div>
+          <div class="risk-filters" aria-label="按风险分级与类型筛选">
+            <button type="button" class="risk-chip active" data-risk-filter="all">全部级别</button>
+            <button type="button" class="risk-chip" data-risk-filter="tool">工具类</button>
+            <button type="button" class="risk-chip" data-risk-filter="analysis">分析类</button>
+            <button type="button" class="risk-chip" data-risk-filter="signal">信号类</button>
+            <button type="button" class="risk-chip" data-risk-filter="ai">仅看 AI 类</button>
+          </div>
+        </div>
+
+        <div class="plugin-grid" id="pluginGrid"><article class="plugin-card" data-cat="kline" data-plugin-id="guhai-lab/chan-classic" tabindex="0" role="button" aria-label="查看插件 原著缠论 详情"><div><div class="plugin-card-top"><div><h3>原著缠论</h3><div class="plugin-cat-label">K 线算法</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">严格按缠论原著划分分型、笔、线段与大级别，绘制笔中枢、线段中枢与 K 线中枢，并标注 MACD 力度减弱。</p></div><div class="plugin-foot"><span class="tnum">月 / 周 / 日 / 30m / 5m</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="kline" data-plugin-id="amu/chan-points" tabindex="0" role="button" aria-label="查看插件 缠论买卖点 详情"><div><div class="plugin-card-top"><div><h3>缠论买卖点</h3><div class="plugin-cat-label">K 线算法</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">在原著缠论结构上精准标注一买、二买、三买与对应卖点生命周期，兼顾次级别结构联动与条件选股。</p></div><div class="plugin-foot"><span class="tnum">月 / 周 / 日 / 30m / 5m</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="kline" data-plugin-id="guhai-lab/moer-chan" tabindex="0" role="button" aria-label="查看插件 摩尔缠论 详情"><div><div class="plugin-card-top"><div><h3>摩尔缠论</h3><div class="plugin-cat-label">K 线算法</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">按摩尔缠论体系划分常规/跳空转折 K、零段断层虚线、线段与中枢结构，清晰刻画多周期走势脉络。</p></div><div class="plugin-foot"><span class="tnum">月 / 周 / 日 / 30m / 5m</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="kline" data-plugin-id="amu/moer-points" tabindex="0" role="button" aria-label="查看插件 摩尔缠论买卖点 详情"><div><div class="plugin-card-top"><div><h3>摩尔缠论买卖点</h3><div class="plugin-cat-label">K 线算法</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">标出看多与失效、进一/进二/进三/防守买点、被动/主动卖点及安全边界框，每个点附判定依据与出处。</p></div><div class="plugin-foot"><span class="tnum">月 / 周 / 日 / 30m / 5m</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="kline" data-plugin-id="amu/cps" tabindex="0" role="button" aria-label="查看插件 龙头主力操盘术 详情"><div><div class="plugin-card-top"><div><h3>龙头主力操盘术</h3><div class="plugin-cat-label">K 线算法</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">多周期捕捉龙头与主力启动结构，支持日/周/月/季线信号标注，并独创「含本周候选」动态预判模式。</p></div><div class="plugin-foot"><span class="tnum">季 / 月 / 周 / 日</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/decision" tabindex="0" role="button" aria-label="查看插件 今日决策 详情"><div><div class="plugin-card-top"><div><h3>今日决策</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">聚合指数、宏观四格、市场情绪、主线热点与风险指令，在一屏内给出「今天做不做与怎么做」的结论卡。</p></div><div class="plugin-foot"><span class="tnum">盘中实时 + 盘后定稿</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/trade-systems" tabindex="0" role="button" aria-label="查看插件 市场择时 详情"><div><div class="plugin-card-top"><div><h3>市场择时</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">系统化跟踪大盘多维择时信号与仓位档位，并在 K 线图上叠加「市场情绪底色」与盘中实时档位估算。</p></div><div class="plugin-foot"><span class="tnum">日线 + 盘中估算</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/market-mood" tabindex="0" role="button" aria-label="查看插件 涨停与情绪 详情"><div><div class="plugin-card-top"><div><h3>涨停与情绪</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">刻画全市场涨跌停生态、连板高度、炸板率、晋级率与情绪温度曲线，内置「情绪九格」同屏联动。</p></div><div class="plugin-foot"><span class="tnum">盘中采样 + 历史序列</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/mood-grid" tabindex="0" role="button" aria-label="查看插件 情绪九格 详情"><div><div class="plugin-card-top"><div><h3>情绪九格</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">将市场所处位置映射到 3×3 情绪矩阵，直观定位当前所处象限与对应策略适配度，支持盘中实时估算。</p></div><div class="plugin-foot"><span class="tnum">日频 + 盘中估算</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/themes" tabindex="0" role="button" aria-label="查看插件 主线与题材 详情"><div><div class="plugin-card-top"><div><h3>主线与题材</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">识别当前市场核心主线、五类角色卡、赚钱效应、拥挤度、持续性、板块热力图与跌停风险池。</p></div><div class="plugin-foot"><span class="tnum">盘中多轮 + 盘后复盘</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/capital-flow" tabindex="0" role="button" aria-label="查看插件 资金流向 详情"><div><div class="plugin-card-top"><div><h3>资金流向</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">展示全行业 L2 主力净额排行、全市场大成交个股主力净额两端，以及交易时段每 10 分钟行业资金日内曲线。</p></div><div class="plugin-foot"><span class="tnum">交易时段每 10 分钟</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/longhu" tabindex="0" role="button" aria-label="查看插件 龙虎榜 详情"><div><div class="plugin-card-top"><div><h3>龙虎榜</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">每日盘后自动归档全市场龙虎榜明细，按机构席位、游资动向与净买入额结构化呈现，一键联动 K 线。</p></div><div class="plugin-foot"><span class="tnum">每日 17:00 / 21:10</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/news-ai" tabindex="0" role="button" aria-label="查看插件 消息面研判 详情"><div><div class="plugin-card-top"><div><h3>消息面研判</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">纯程序规则引擎实时聚合五大公开快讯源，按词表与 A 股映射自动判别类别、方向与强弱，相似事件智能合并。</p></div><div class="plugin-foot"><span class="tnum">全天候快讯实时聚合</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="market" data-plugin-id="guhai-lab/overseas" tabindex="0" role="button" aria-label="查看插件 海外市场 详情"><div><div class="plugin-card-top"><div><h3>海外市场</h3><div class="plugin-cat-label">市场盘面</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">一站式追踪美股核心指数、中概股、A50 期货、离岸汇率与大宗商品夜盘表现，把握次日开盘外部映射。</p></div><div class="plugin-foot"><span class="tnum">盘前与盘中更新</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/research" tabindex="0" role="button" aria-label="查看插件 公司研究（基本面排雷） 详情"><div><div class="plugin-card-top"><div><h3>公司研究（基本面排雷）</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">基于公告日严格对齐的专业财务数据，自动完成公司基本面红黄灯排雷、核心指标体检表与历史估值分位。</p></div><div class="plugin-foot"><span class="tnum">按需实时生成</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/research-ai" tabindex="0" role="button" aria-label="查看插件 公司研究 · AI 深度版 详情"><div><div class="plugin-card-top"><div><h3>公司研究 · AI 深度版</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-ai">AI</span><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">无缝集成于公司研究页：先由程序取证并红黄灯定级，再交由 AI 撰写结构化深度研究报告。</p></div><div class="plugin-foot"><span class="tnum">按需触发</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/chain" tabindex="0" role="button" aria-label="查看插件 产业链研究 详情"><div><div class="plugin-card-top"><div><h3>产业链研究</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-ai">AI</span><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">输入行业/产品（如光模块、固态电池）或公司，AI 拆解上下游图谱，程序逐家计算「业务纯度」并输出九章取证研报。</p></div><div class="plugin-foot"><span class="tnum">按需触发（支持历史对比）</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/forecast" tabindex="0" role="button" aria-label="查看插件 业绩预告 详情"><div><div class="plugin-card-top"><div><h3>业绩预告</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">全市场报告期业绩预告自动扫描，按超预期与下修风险划分为「掘金池」「陷阱池」与披露分层统计。</p></div><div class="plugin-foot"><span class="tnum">报告期定时刷新</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/restructuring" tabindex="0" role="button" aria-label="查看插件 重组拆解 详情"><div><div class="plugin-card-top"><div><h3>重组拆解</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-ai">AI</span><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">针对并购重组、资产注入与控制权变更公告，结合规则框架与大模型深度拆解交易对价、稀释效应与关键节点。</p></div><div class="plugin-foot"><span class="tnum">按需触发</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/reports" tabindex="0" role="button" aria-label="查看插件 每日报告 详情"><div><div class="plugin-card-top"><div><h3>每日报告</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-calm">分析类</span></div></div><p class="plugin-desc">沉淀每日盘前策略、盘后复盘与周末深度汇总报告，支持站内统一排版阅读与历史档案检索。</p></div><div class="plugin-foot"><span class="tnum">盘前 / 盘后定稿</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="research" data-plugin-id="guhai-lab/knowledge" tabindex="0" role="button" aria-label="查看插件 知识库 详情"><div><div class="plugin-card-top"><div><h3>知识库</h3><div class="plugin-cat-label">深度研究</div></div><div class="plugin-badges"><span class="tag tag-info">工具类</span></div></div><p class="plugin-desc">内置体系化交易方法论、缠论课程图谱与研究笔记库，支持全文检索、图文引用与站内双向跳转。</p></div><div class="plugin-foot"><span class="tnum">随体系持续同步</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="trade" data-plugin-id="amu/holding-levels" tabindex="0" role="button" aria-label="查看插件 持仓价位 详情"><div><div class="plugin-card-top"><div><h3>持仓价位</h3><div class="plugin-cat-label">持仓与风控</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">在「我的持仓」表中直接扩展止损位、压力位、支撑位三列，支持缠论 CPS 与摩尔缠论双算法切换。</p></div><div class="plugin-foot"><span class="tnum">多周期联合计算</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="trade" data-plugin-id="amu/buy-plan" tabindex="0" role="button" aria-label="查看插件 买点诊断 详情"><div><div class="plugin-card-top"><div><h3>买点诊断</h3><div class="plugin-cat-label">持仓与风控</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">对目标股票执行多维度结构与风险硬闸体检，结合大盘择时与个股买点生命周期输出入场可行性评估。</p></div><div class="plugin-foot"><span class="tnum">按需实时诊断</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="trade" data-plugin-id="amu/buy-hints" tabindex="0" role="button" aria-label="查看插件 观察池买点提示 详情"><div><div class="plugin-card-top"><div><h3>观察池买点提示</h3><div class="plugin-cat-label">持仓与风控</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">每个交易日 14:40 自动把观察池全量诊断一遍，按「可买 → 等待 → 其他」清晰排序，不错过跟踪标的。</p></div><div class="plugin-foot"><span class="tnum">交易日 14:40 自动汇总</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="trade" data-plugin-id="amu/holding-alerts" tabindex="0" role="button" aria-label="查看插件 持仓卖出提醒 详情"><div><div class="plugin-card-top"><div><h3>持仓卖出提醒</h3><div class="plugin-cat-label">持仓与风控</div></div><div class="plugin-badges"><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">交易日按 30 分钟 K 线节点及收盘自动巡检持仓，触发新卖点或跌破止损线即时推送站内与多渠道预警。</p></div><div class="plugin-foot"><span class="tnum">盘中 30m 节点 + 收盘</span><span class="more-link">详情 →</span></div></article><article class="plugin-card" data-cat="trade" data-plugin-id="amu/ai-diagnosis" tabindex="0" role="button" aria-label="查看插件 AI 持仓诊断 详情"><div><div class="plugin-card-top"><div><h3>AI 持仓诊断</h3><div class="plugin-cat-label">持仓与风控</div></div><div class="plugin-badges"><span class="tag tag-ai">AI</span><span class="tag tag-warn">信号类</span></div></div><p class="plugin-desc">综合持仓成本、结构支撑阻力、大盘环境与近期事件，由 AI 生成结构化的个股持仓体检与应对预案。</p></div><div class="plugin-foot"><span class="tnum">按需触发 / 可选定时</span><span class="more-link">详情 →</span></div></article></div>
+
+        <div class="risk-legend">
+          <div class="risk-legend-item">
+            <strong><span class="tag tag-info">工具类 tool</span>客观呈现与规则执行</strong>
+            用于多周期结构画线、资金排行、龙虎榜、海外市场与知识库，不直接输出买卖结论。
+          </div>
+          <div class="risk-legend-item">
+            <strong><span class="tag tag-calm">分析类 analysis</span>盘面与基本面结构化研判</strong>
+            提供情绪周期、题材主线、公司基本面红黄灯排雷与产业链取证报告，辅助研究决策。
+          </div>
+          <div class="risk-legend-item">
+            <strong><span class="tag tag-warn">信号类 signal</span>买卖点、止损与风控提示</strong>
+            首次使用强制弹窗确认风险揭示，所有信号均附带模拟/参考提示，不构成投资建议。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 策略与回测 ==================== -->
+    <section class="section" id="strategy">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker"><i></i>STRATEGY &amp; BACKTEST</div>
+          <h2>拒绝过拟合曲线，让策略经受 20 年牛熊与 14:30 实盘检验</h2>
+          <p>
+            无论是零代码积木拼装还是公式编写，股海星图都用同一套透明标尺丈量策略：2.2 秒跑完 20 年全历史、逐段拆分压力区间，并为每个上架策略开启公开的 14:30 共享模拟账本。
+          </p>
+        </div>
+
+        <div class="strategy-flow">
+          <div class="flow-step">
+            <div class="step-num">01</div>
+            <h3>积木 / 公式双模编写</h3>
+            <p>通过股票范围、嵌套买入积木、排序取前、止盈止损与大盘择时 5 步搭出策略；积木与公式双向互转，自动接入你安装的结构插件条件。</p>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">02</div>
+            <h3>2.2 秒 20 年标准回测</h3>
+            <p>内置佣金、按日印花税、滑点、T+1、涨跌停与停牌限制；同步输出逐年/分段独立回测与随机选股对照，彻底揭开伪有效策略。</p>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">03</div>
+            <h3>硬性牛熊覆盖门槛</h3>
+            <p>所有上架策略必须通过平台统一参数标准回测，覆盖至少一轮完整牛市与熊市；详情页默认首屏呈现分阶段绩效与风格暴露，不藏回撤。</p>
+          </div>
+          <div class="flow-step">
+            <div class="step-num">04</div>
+            <h3>14:30 账本与实盘排行</h3>
+            <p>上架后以 100 万虚拟资金开账，交易日 14:30 定格全市场快照推进调仓，回测段与实盘段不断档衔接；满 20 交易日自动角逐实盘排行榜。</p>
+          </div>
+        </div>
+
+        <div class="strategy-detail-grid">
+          <div class="data-card">
+            <div class="data-card-h">
+              <h3>客观市场阶段与四大压力检验区间</h3>
+              <span>基于上证指数 20% 规则自动划分</span>
+            </div>
+            <div class="table-scroll">
+              <table class="atlas-table">
+                <thead>
+                  <tr>
+                    <th>阶段性质</th>
+                    <th>时间区间</th>
+                    <th>市场特征与策略检验重点</th>
+                  </tr>
+                </thead>
+                <tbody id="marketPhasesBody"><tr><td><span class="tag tag-rise">牛市</span></td><td class="tnum">2005-06 — 2007-10</td><td class="desc-cell">股权分置改革牛市，上证指数由约 1000 点升至 6124 点</td></tr><tr><td><span class="tag tag-fall">压力 · 熊市</span></td><td class="tnum">2007-10 — 2008-10</td><td class="desc-cell">全球金融危机系统性下跌，检验策略极端风控与回撤底线</td></tr><tr><td><span class="tag tag-warn">震荡下行</span></td><td class="tnum">2009-08 — 2014-06</td><td class="desc-cell">长期结构分化与存量震荡，小盘与大盘风格显著切换</td></tr><tr><td><span class="tag tag-rise">牛市</span></td><td class="tnum">2014-07 — 2015-06</td><td class="desc-cell">杠杆牛市加速上行，上证指数触及 5178 点</td></tr><tr><td><span class="tag tag-fall">压力 · 股灾</span></td><td class="tnum">2015-06 — 2016-01</td><td class="desc-cell">流动性骤降与熔断冲击，检验连续跌停下的止损执行力</td></tr><tr><td><span class="tag tag-fall">压力 · 熊市</span></td><td class="tnum">2018-01 — 2019-01</td><td class="desc-cell">去杠杆与外部贸易摩擦，全市场普跌环境压力检验</td></tr><tr><td><span class="tag tag-rise">结构牛市</span></td><td class="tnum">2019-01 — 2021-02</td><td class="desc-cell">核心资产与景气成长主线行情，检验趋势持仓能力</td></tr><tr><td><span class="tag tag-fall">压力 · 冲击</span></td><td class="tnum">2024-01 — 2024-02</td><td class="desc-cell">小盘流动性急跌冲击，单列暴露「小盘风格依赖」风险</td></tr><tr><td><span class="tag tag-info">政策反弹</span></td><td class="tnum">2024-09 — 至今</td><td class="desc-cell">「9·24」政策拐点放量修复，叠加最新 14:30 实盘账本校验</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="data-card">
+            <div class="data-card-h">
+              <h3>交易日 14:30 策略账本运行时间线</h3>
+              <span>回测与实盘同口径</span>
+            </div>
+            <div class="rules-list">
+              <div class="rule-row">
+                <div class="rule-time">14:30:00</div>
+                <div class="rule-body">
+                  <strong>全市场定格帧快照</strong>
+                  <p>行情接收进程抓取沪深京全市场定格报价（覆盖率 ≥ 98% 判定齐全）与 8 大指数，合成 14:30 定格日线。</p>
+                </div>
+              </div>
+              <div class="rule-row">
+                <div class="rule-time">14:31</div>
+                <div class="rule-body">
+                  <strong>先卖后买、当天成交</strong>
+                  <p>先按 14:30 价格执行止盈、止损与条件卖出（跌停/停牌顺延次日）；卖出回笼资金当天依次买入空缺席位，精确计算每只仓位与总仓位。</p>
+                </div>
+              </div>
+              <div class="rule-row">
+                <div class="rule-time">14:40 前</div>
+                <div class="rule-body">
+                  <strong>多渠道盘中调仓推送</strong>
+                  <p>有调仓的策略通过站内消息、微信、群机器人或浏览器准点推送；不同日期开始跟随的用户共享同一本账，自动给出对齐持仓提示。</p>
+                </div>
+              </div>
+              <div class="rule-row">
+                <div class="rule-time">19:30</div>
+                <div class="rule-body">
+                  <strong>策略战绩与净值归档</strong>
+                  <p>按当日实际成交与收盘价更新总资产、浮动盈亏、同期沪深 300 / 中证 1000 超额与胜率，写定入账永不篡改。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 使用说明与自选上手教程 ==================== -->
+    <section class="section section-alt" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker"><i></i>USER GUIDE &amp; TUTORIAL</div>
+          <h2>使用说明与自选上手教程</h2>
+          <p>
+            按你的使用场景自选左侧教程章节，一步一步完成从首次登录、多周期看图、持仓风控、积木策略到电脑/手机独立应用（PWA）安装的全流程上手。
+          </p>
+        </div>
+
+        <div class="guide-shell">
+          <aside class="guide-nav" id="guideNav" aria-label="使用说明章节目录"></aside>
+          <div class="guide-panel" id="guidePanel"><div class="guide-panel-head"><div><h3>新手快速上手：从登录到日常使用闭环</h3><p>按以下 5 步完成基础配置，即可建立「盘前决策 → 盘中看图与提醒 → 盘后复盘」的完整研究节奏。</p></div><span class="tag tag-brand tnum" style="margin-top:4px;">共 5 步</span></div><div class="guide-steps"><article class="guide-step"><span class="guide-step-idx">1</span><div class="guide-step-body"><div class="guide-step-top"><h4>认识动态导航与快捷搜索</h4><span class="guide-path">左侧导航栏 · 顶栏搜索框（Ctrl + K）</span></div><p>左侧菜单按「今日总览、策略与创作、研究中心、市场盘面、交易管理、信息中心、我的」分组。K 线、持仓、观察池等基础功能常驻；其余页面随你安装的插件动态出现。按 Ctrl + K 可秒搜股票代码、拼音首字母、页面或插件。</p></div></article><article class="guide-step"><span class="guide-step-idx">2</span><div class="guide-step-body"><div class="guide-step-top"><h4>多页签切换，保留页面现场</h4><span class="guide-path">工作区顶部页签栏</span></div><p>打开过的页面会在顶栏保留为工作区页签。切回已打开的页面时，筛选条件、列表滚动位置与未关闭抽屉都会原样保留，无需反复重新加载；点击页签上的 × 关闭后再打开才会刷新。</p></div></article><article class="guide-step"><span class="guide-step-idx">3</span><div class="guide-step-body"><div class="guide-step-top"><h4>先录入「我的持仓」与「观察池」</h4><span class="guide-path">交易管理 → 我的持仓 / 观察池</span></div><p>在「我的持仓」点「添加持仓」，填入代码、成本价、股数与买入日（买入日决定持有天数，多项风控算法依赖此项）并填好总资产；想跟踪但未买入的标的放进「观察池」，建议备注加入来源（如「算法·买点」）方便复盘。</p></div></article><article class="guide-step"><span class="guide-step-idx">4</span><div class="guide-step-body"><div class="guide-step-top"><h4>在插件中心按需装配工具</h4><span class="guide-path">策略与创作 → 插件中心</span></div><p>进入插件中心可按板块、工具/分析/信号、程序类/AI 类及「已安装/未安装」筛选。点「详情」确认插件功能和呈现位置后再安装，依赖插件会自动一并解决；需要定制参数（如切换算法、开关定时提醒）可在「插件中心 → 我的」里配置。</p></div></article><article class="guide-step"><span class="guide-step-idx">5</span><div class="guide-step-body"><div class="guide-step-top"><h4>日常使用节奏与页内导览</h4><span class="guide-path">今日决策 · 右上角「?」使用说明</span></div><p>盘前先看「今日决策」把握大盘结论、情绪九格与主线热点；盘中看多周期 K 线与顶栏铃铛提醒；收盘后查阅复盘报告与策略战绩。任意页面点击右上角「?」可随时打开该页图文说明并启动「开始导览」逐步高亮指引。</p></div></article></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 通达信内嵌配置教程与版面下载 ==================== -->
+    <section class="section" id="tdx-guide">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker"><i></i>TONGDAXIN LAYOUT &amp; TUTORIAL</div>
+          <h2>通达信内嵌教程与定制版面下载</h2>
+          <p>
+            我们已为你预先配好包含 16 个完整看盘单元的通达信定制版面文件（<code>.sp</code>），直接下载导入 30 秒即可使用；如果你更习惯保留自己原有的通达信版面，也可以切换到「手动嵌入」按需生成专属网址。
+          </p>
+        </div>
+
+        <!-- 方案切换页签 -->
+        <div class="tdx-mode-tabs" role="tablist" aria-label="选择通达信配置方式">
+          <button type="button" class="tdx-mode-tab active" data-tdx-pane-btn="import" role="tab">
+            <span>方案一：下载定制版面直接导入</span>
+            <span class="tag tag-brand" style="margin-left:8px;">推荐 · 30 秒搞定</span>
+          </button>
+          <button type="button" class="tdx-mode-tab" data-tdx-pane-btn="manual" role="tab">
+            <span>方案二：手动嵌入到自己已有版面</span>
+            <span class="tag" style="margin-left:8px;">自定义网址</span>
+          </button>
+        </div>
+
+        <!-- 方案一：一键下载 .sp 版面 + 导入教程 -->
+        <div class="tdx-pane active" data-tdx-pane="import">
+          <div class="tdx-dl-grid" id="tdxDownloadGrid"><article class="tdx-dl-card primary"><div><div class="tdx-dl-top"><div><h3>股海星图（主线路版面）</h3><div class="tdx-dl-meta">线路：tr.guhaivip.com · 大小 7.2 KB</div></div><span class="tag tag-brand">主线路 · 推荐</span></div><p>内嵌主线路轻量单图窗口，已预置自选股、热门板块、分时/闪电图、五档盘口、筹码分布、板块龙头与 F10 等 16 个完整看盘单元，自动跟随通达信黑白皮肤。</p></div><div class="tdx-dl-actions"><span class="tdx-dl-file">文件名：ghxt.sp</span><a class="btn btn-primary btn-sm" href="./%E7%89%88%E9%9D%A2/ghxt.sp" download="ghxt.sp"><span>下载 ghxt.sp</span></a></div></article><article class="tdx-dl-card"><div><div class="tdx-dl-top"><div><h3>股海星图（备用线路版面）</h3><div class="tdx-dl-meta">线路：gp.guhaivip.com · 大小 7.2 KB</div></div><span class="tag tag-info">备用线路</span></div><p>与主版面保持完全一致的 16 单元看盘布局，内嵌网址指向备用线路。建议与主版面一并导入，遇单线路网络波动时一键切换不中断看盘。</p></div><div class="tdx-dl-actions"><span class="tdx-dl-file">文件名：ghxt备用.sp</span><a class="btn  btn-sm" href="./%E7%89%88%E9%9D%A2/ghxt%E5%A4%87%E7%94%A8.sp" download="ghxt备用.sp"><span>下载 ghxt备用.sp</span></a></div></article></div>
+
+          <div class="tdx-units-bar">
+            <div class="tdx-units-head">
+              <strong>导入后自带 16 单元完整看盘布局</strong>
+              <span>一次导入，自动适配通达信黑/白皮肤与底色，切换股票 ≤ 1 秒同步刷新</span>
+            </div>
+            <div class="tdx-units-groups" id="tdxUnitsGroups"><div class="tdx-unit-col"><div class="tdx-unit-col-t">核心主图</div><div class="tdx-unit-col-list">股海星图（K 线 + 算法图层）</div></div><div class="tdx-unit-col"><div class="tdx-unit-col-t">选股列表</div><div class="tdx-unit-col-list">自选股 · 热门板块</div></div><div class="tdx-unit-col"><div class="tdx-unit-col-t">实时盘口</div><div class="tdx-unit-col-list">分时图 · 闪电图 · 五档盘口 · 成交明细 · 分价表</div></div><div class="tdx-unit-col"><div class="tdx-unit-col-t">板块联动</div><div class="tdx-unit-col-list">所属板块 · 板块龙头 · 板块分时 · 板块 K 线</div></div><div class="tdx-unit-col"><div class="tdx-unit-col-t">深度资料</div><div class="tdx-unit-col-list">筹码分布 · 综合资讯 · F10 资料 · 扫雷宝</div></div></div>
+          </div>
+
+          <div class="tdx-layout-grid">
+            <div class="tdx-steps-card">
+              <div class="data-card-h">
+                <h3>方法一：通过通达信「版面管理器」导入（推荐）</h3>
+                <span>图形界面 5 步完成</span>
+              </div>
+              <div class="tdx-step-list" id="tdxImportStepsList"><div class="tdx-step-row"><span class="tdx-step-badge">01</span><div><h4>下载版面文件到本地电脑</h4><p>点击上方按钮下载 ghxt.sp（主线路），建议同时下载 ghxt备用.sp（备用线路）保存到桌面或容易找到的文件夹，无需解压。</p></div></div><div class="tdx-step-row"><span class="tdx-step-badge">02</span><div><h4>打开通达信 → 进入「版面管理器」</h4><p>启动通达信电脑客户端，在顶部菜单依次点击「功能」→「定制版面」→「版面管理器」。</p></div></div><div class="tdx-step-row"><span class="tdx-step-badge">03</span><div><h4>点击「导入版面」并选中下载的 .sp 文件</h4><p>在版面管理器窗口右侧点击「导入版面」，选择刚刚下载的 ghxt.sp 确认导入（重复一次即可把 ghxt备用.sp 也导入列表）。</p></div></div><div class="tdx-step-row"><span class="tdx-step-badge">04</span><div><h4>打开「股海星图」版面并首次登录账号</h4><p>在定制版面列表中双击「股海星图」即可进入完整 16 单元界面。首次打开时股海星图窗格会提示登录，登录一次你的账号后自动返回当前股票并保持登录态。</p></div></div><div class="tdx-step-row"><span class="tdx-step-badge">05</span><div><h4>即刻体验切股秒联与自定义微调</h4><p>在左侧自选股或通达信任意位置切换股票，股海星图主图都会 ≤ 1 秒同步刷新并自动适配通达信黑/白皮肤。若想调整窗格大小，拖动分隔线后按 Ctrl + S 即可保存。</p></div></div></div>
+            </div>
+
+            <div class="tdx-side-stack">
+              <div class="data-card">
+                <div class="data-card-h">
+                  <h3>方法二：直接复制到通达信安装目录</h3>
+                  <span>适合熟悉目录的用户</span>
+                </div>
+                <div class="tdx-dir-box">
+                  <p>如果不想进版面管理器，也可以直接把下载好的 <code>ghxt.sp</code> 和 <code>ghxt备用.sp</code> 复制到通达信安装目录的 <code>pad</code> 文件夹下：</p>
+                  <div class="tdx-path-code tnum">通达信安装目录\T0002\pad\</div>
+                  <p style="margin-top:10px;">例如 <code>D:\new_tdx\T0002\pad\</code>。复制完成后<strong>重启通达信</strong>，在顶部菜单「功能 → 定制版面」里就能直接看到并打开「股海星图」与「股海星图（备用）」。</p>
+                </div>
+              </div>
+
+              <div class="tone-card tone-info" style="grid-column:auto;">
+                <h4>
+                  <span>版面使用与双线路切换贴士</span>
+                  <span class="tag tag-info">实测经验</span>
+                </h4>
+                <ul class="tdx-tips-list">
+                  <li><strong>建议双版面同装：</strong>主线路（<code>ghxt.sp</code>）与备用线路（<code>ghxt备用.sp</code>）内容和设置完全互通，平时用主版面，网络波动时一键切备用。</li>
+                  <li><strong>图表设置自动同步：</strong>在网页或手机端 K 线「指标」面板配置好的均线、缠论/摩尔/龙头操盘术图层，通达信打开即同步生效。</li>
+                  <li><strong>支持双向联动：</strong>在左侧自选股或通达信任意位置切股，股海星图秒级跟随；在股海星图页面点击股票也会自动跳回通达信主图。</li>
+                  <li><strong>快捷键快速调用：</strong>在通达信「版面管理器」中选中「股海星图」，可将其设为常用版面或绑定快捷键，看盘随时一键呼出。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 方案二：手动嵌入到已有版面（专属网址生成器 + 5 步配置） -->
+        <div class="tdx-pane" data-tdx-pane="manual">
+          <div class="tdx-builder">
+            <div class="tdx-builder-head">
+              <div>
+                <h3>第一步：按需自选配置，生成通达信专属网址</h3>
+                <p>所有参数实时拼接，自动带上通达信股票代码与市场号占位符，复制后直接粘贴进通达信网页单元即可。</p>
+              </div>
+              <span class="tag tag-brand">支持 Chromium 81 · 双向联动</span>
+            </div>
+
+            <div class="tdx-options tdx-options-4">
+              <div class="tdx-opt-group">
+                <div class="tdx-opt-label">1. 访问线路</div>
+                <div class="tdx-radio-row" data-tdx-group="host">
+                  <button type="button" class="tdx-opt-btn active" data-tdx-val="tr.guhaivip.com">主线路（推荐）</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="gp.guhaivip.com">备用线路</button>
+                </div>
+              </div>
+
+              <div class="tdx-opt-group">
+                <div class="tdx-opt-label">2. 内嵌显示模式</div>
+                <div class="tdx-radio-row" data-tdx-group="mode">
+                  <button type="button" class="tdx-opt-btn active" data-tdx-val="chart">轻量单图模式</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="full">完整工作台模式</button>
+                </div>
+              </div>
+
+              <div class="tdx-opt-group" id="tdxPeriodGroup">
+                <div class="tdx-opt-label">3. 默认启动周期</div>
+                <div class="tdx-radio-row" data-tdx-group="period">
+                  <button type="button" class="tdx-opt-btn active" data-tdx-val="">跟随账号设置</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="1d">日线</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="1w">周线</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="30m">30分</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="5m">5分</button>
+                </div>
+              </div>
+
+              <div class="tdx-opt-group" id="tdxThemeGroup">
+                <div class="tdx-opt-label">4. 配色主题</div>
+                <div class="tdx-radio-row" data-tdx-group="theme">
+                  <button type="button" class="tdx-opt-btn active" data-tdx-val="auto">跟随通达信皮肤</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="dark">固定纯黑暗色</button>
+                  <button type="button" class="tdx-opt-btn" data-tdx-val="light">固定碳灰亮色</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="tdx-output-box">
+              <div class="tdx-url-display tnum" id="tdxUrlOutput"></div>
+              <button type="button" class="btn btn-primary btn-sm tdx-copy-btn" id="tdxCopyBtn">
+                <svg class="btn-icon-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span id="tdxCopyText">一键复制网址</span>
+              </button>
+            </div>
+            <div class="tdx-builder-hint" id="tdxModeHint"></div>
+          </div>
+
+          <div class="tdx-layout-grid">
+            <div class="tdx-steps-card">
+              <div class="data-card-h">
+                <h3>通达信「定制版面」5 步手动配置流程</h3>
+                <span>嵌入任意已有版面</span>
+              </div>
+              <div class="tdx-step-list" id="tdxStepsList"></div>
+            </div>
+
+            <div class="tdx-side-stack">
+              <div class="data-card">
+                <div class="data-card-h">
+                  <h3>网址占位符与参数说明</h3>
+                  <span>系统自动识别</span>
+                </div>
+                <div class="table-scroll">
+                  <table class="atlas-table">
+                    <thead>
+                      <tr>
+                        <th>参数 / 占位符</th>
+                        <th>作用说明</th>
+                      </tr>
+                    </thead>
+                    <tbody id="tdxParamsBody"><tr><td class="tnum" style="color:var(--link);font-weight:600;">code=xxxxxx</td><td class="desc-cell">通达信自动替换为当前选中标的的 6 位股票代码（如 600519）</td></tr><tr><td class="tnum" style="color:var(--link);font-weight:600;">sc=##SETCODE##</td><td class="desc-cell">通达信自动填入市场号（0 深圳、1 上海、2 北京），已自动适配上证指数 1#999999</td></tr><tr><td class="tnum" style="color:var(--link);font-weight:600;">tdxbk=##tdxbk##</td><td class="desc-cell">自动跟随通达信配色风格（0 为纯黑暗色主题，1 为碳灰亮色主题）</td></tr><tr><td class="tnum" style="color:var(--link);font-weight:600;">tdxbkcolor=##tdxbkcolor##</td><td class="desc-cell">暗色模式下自动继承通达信版面背景色，视觉无缝融入客户端</td></tr><tr><td class="tnum" style="color:var(--link);font-weight:600;">period=1d / 1w / 30m / 5m</td><td class="desc-cell">可选参数；留空时自动跟随你账号里保存的默认周期，填入则锁定启动周期</td></tr></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 开发者与创作者生态 ==================== -->
+    <section class="section section-alt" id="developers">
+      <div class="container">
+        <div class="creator-banner">
+          <div>
+            <div class="sec-kicker"><i></i>CREATOR ECOSYSTEM</div>
+            <h2>把你的交易逻辑，变成经得起验证的作品</h2>
+            <p>
+              在股海星图，经验丰富的交易者与开发者可以在指标中心、策略中心与插件中心创作并发布自己的公式指标、积木策略与专业插件。平台负责 20 年牛熊校验、源码逻辑保护与 14:30 托管模拟账本，让你专注打磨算法本身。
+            </p>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;">
+              <a class="btn btn-primary" href="https://gp.guhaivip.com" target="_blank" rel="noopener" style="margin-right:10px;margin-bottom:8px;">进入工作台开始创作</a>
+              <span class="tag tag-calm" style="margin-bottom:8px;">atlas-core 规划 AGPL-3.0 开源</span>
+            </div>
+          </div>
+
+          <div class="creator-points">
+            <div class="creator-pt">
+              <strong>隐藏核心逻辑，只晒真战绩</strong>
+              <span>发布策略与指标可选择隐藏公式源码，由平台服务端统一计算并生成标准牛熊报告与实盘模拟账本，兼顾知识产权保护与结果公信力。</span>
+            </div>
+            <div class="creator-pt">
+              <strong>标准化插件 SDK 与自动质检</strong>
+              <span>平台提供统一数据契约、扩展点（页面、图层、持仓列、定时任务、选股条件）以及防未来函数逐根截断核验与设计规范检查。</span>
+            </div>
+            <div class="creator-pt">
+              <strong>14:30 托管模拟账本与实盘榜单</strong>
+              <span>通过牛熊周期标准回测并审核发布的策略，自动接入每日 14:30 定格模拟账本，不断档记录每一笔调仓与超额表现，满 20 交易日参与实盘排行。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 常见问题 ==================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head center">
+          <div class="sec-kicker"><i></i>FAQ</div>
+          <h2>常见问题解答</h2>
+          <p>关于通达信内嵌联动、多端同步、自定义 AI 接口与平台定位的实用解答。</p>
+        </div>
+        <div class="faq-list" id="faqList"><div class="faq-item open"><button type="button" class="faq-q" aria-expanded="true"><span>通达信内嵌窗口支持双向联动吗？会不会卡顿或变形？</span></button><div class="faq-a">支持双向联动。在通达信里切换股票，内嵌窗口通过轻量入口直接拉取 K 线与算法图层，≤ 1 秒出图且无冗余外壳闪烁；在工作台列表或选股结果里点股票，也会通过通达信内置的 TDXQuery / treeid 协议同步切换通达信主窗口。前端专门做了 Chromium 81 双目标构建与真实浏览器截图门禁，确保老内核下依然清晰不乱码。</div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>在网页端调好的均线和缠论图层，通达信和手机端会自动同步吗？</span></button><div class="faq-a">会的。图表设置（均线周期与颜色、布林带、副图指标、原著缠论/摩尔缠论/龙头操盘术图层开关与显示细节）以及主题、涨跌色、持仓、观察池全部按账号实时同步。在任意一端修改后，其他在线设备自动更新。</div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>之前老版本在通达信配好的旧链接（带 tdx=1）还能直接用吗？</span></button><div class="faq-a">完全兼容。系统在页面入口自动识别旧版带 tdx=1、code、sc 的链接并无感重定向到新版轻量图表入口（/tdx），原有配置无需大改；如果想体验自动跟随通达信黑白皮肤，按上方「通达信内嵌教程」更新为新版网址即可。</div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>AI 类研究插件可以使用我自己的大模型 API 吗？</span></button><div class="faq-a">可以。在工作台「账号与设备 → AI 模型密钥」中，支持自由填写任意 OpenAI 兼容的接口地址、模型名称与 API Key，配置后系统会自动列出可用模型，供「公司研究·AI 深度版」「产业链研究」「重组拆解」「AI 持仓诊断」直接调用。</div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>策略回测为什么强调 20 年全历史和「14:30 定格」规则？</span></button><div class="faq-a">只看近一两年行情容易陷入局部过拟合。股海星图内置 2005 年起含 314 只已退市股票的完整日线面板库，自动按上证指数 20% 规则拆分牛市、熊市、震荡与 4 大历史压力区间；并统一采用每个交易日 14:30 先卖后买当天成交的规则，使历史回测与上架后的实盘模拟账本口径一致、可对照验证。</div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>股海星图支持绑定券商实盘自动下单吗？</span></button><div class="faq-a">不支持。股海星图定位于「投资研究工具与算法运行平台」，不接入任何券商实盘交易通道，不代用户下单。所有策略账本、买卖点标注与诊断结果仅作研究记录与算法验证参考，投资决策与交易执行完全由用户自主完成。</div></div></div>
+      </div>
+    </section>
+
+    <!-- ==================== 底部 CTA ==================== -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>组装属于你的 A 股研究星图</h2>
+        <p>登录股海星图工作台，用清晰的数据、经得起检验的结构算法与 20 年标准回测，建立可复盘、可迭代的研究体系。</p>
+        <div style="display:flex;justify-content:center;flex-wrap:wrap;">
+          <a class="btn btn-primary btn-lg" href="https://gp.guhaivip.com" target="_blank" rel="noopener" style="margin:0 6px 10px;">
+            <span>立即进入 gp.guhaivip.com</span>
+            <svg class="btn-icon-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="btn btn-lg" href="#tdx-guide" style="margin:0 6px 10px;">查看通达信内嵌教程</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 页脚与免责声明 ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-link" href="#top">
+            <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="var(--brand)"/>
+              <path d="M12 46 25 30l10 8 17-20" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="25" cy="30" r="4.5" fill="#ffffff"/>
+              <circle cx="35" cy="38" r="4.5" fill="#ffffff"/>
+              <circle cx="52" cy="18" r="5.5" fill="#ffd5da"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">股海星图</span>
+              <span class="brand-en">GUHAI ATLAS</span>
+            </span>
+          </a>
+          <p>
+            平台 + 插件的 A 股投资研究工作台与算法运行平台。数据优先、一致克制、多端互通，致力于为个人投资者提供工程级投研工具。
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>产品功能</h4>
+            <a href="#features">核心架构</a>
+            <a href="#plugins">26 款插件生态</a>
+            <a href="#strategy">策略与牛熊回测</a>
+            <a href="#developers">创作者与开放生态</a>
+          </div>
+          <div class="footer-col">
+            <h4>教程与帮助</h4>
+            <a href="#guide">使用说明教程</a>
+            <a href="#tdx-guide">通达信内嵌教程</a>
+            <a href="#faq">常见问题</a>
+            <a href="https://gp.guhaivip.com" target="_blank" rel="noopener">工作台登录入口</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer-box">
+        <strong>免责声明与风险提示：</strong>
+        股海星图定位为投资研究工具与算法运行平台，不接入券商实盘交易，不代用户下单。本网站及工作台展示的指标、策略、选股器、模拟账本等插件及其计算结果、信号、评分、诊断与研报内容，仅供学习研究、交流讨论和经验分享，<strong>不具有证券投资咨询性质，不构成对任何证券的买卖邀请，不构成投资建议或投资咨询意见，不应作为做出任何投资决策的依据</strong>。历史回测和模拟运行结果不代表未来表现。本官网首屏交互式演示图表中展示的标的序列、指数与收益曲线均属「设计稿 · 示例数据」。<strong>投资者据此操作所造成的损失，由投资者自行承担。股市有风险，入市需谨慎。</strong>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 股海星图（Guhai Atlas）· 个人开发者研究项目</span>
+        <span class="tnum">工作台入口：gp.guhaivip.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 插件详情弹窗 ==================== -->
+  <div class="modal-backdrop" id="pluginModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle">插件名称</h3>
+          <div id="modalBadges"></div>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="关闭弹窗">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modalSummary" style="color:var(--text);font-weight:500;"></p>
+        <p id="modalDetail"></p>
+        <div class="modal-meta-grid">
+          <div class="modal-meta-item">
+            <div class="k">适用周期 / 运行频率</div>
+            <div class="v tnum" id="modalPeriods">--</div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="k">工作台呈现位置</div>
+            <div class="v" id="modalEntry">--</div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="k">插件依赖关系</div>
+            <div class="v" id="modalDeps">--</div>
+          </div>
+          <div class="modal-meta-item">
+            <div class="k">合规分类与类型</div>
+            <div class="v" id="modalRiskType">--</div>
+          </div>
+        </div>
+        <div class="modal-risk" id="modalRiskNote"></div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-sm" id="modalCancelBtn">关闭</button>
+        <a class="btn btn-primary btn-sm" href="https://gp.guhaivip.com" target="_blank" rel="noopener">进入工作台体验 →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/chart-demo.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

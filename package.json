@@ -1,0 +1,11 @@
+{
+  "name": "guhai-atlas-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "股海星图（Guhai Atlas）官方网站 — 平台 + 插件的 A 股投资研究工作台",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "preview": "node scripts/dev-server.mjs",
+    "seo:sync": "node scripts/prerender-seo.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /deploy/
+Disallow: /scripts/
+
+Sitemap: https://www.guhaivip.com/sitemap.xml

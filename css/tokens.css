@@ -1,0 +1,266 @@
+/* 股海星图（Guhai Atlas）官网设计令牌
+ * 严格承袭 Guhai Atlas 设计规范（docs/design/设计规范.md 与 web/src/styles/tokens.css）
+ * 支持暗色纯黑终端（默认）与亮色碳灰终端双主题，以及红涨绿跌 / 绿涨红跌独立切换。
+ */
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", monospace;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-pill: 999px;
+
+  --ease: cubic-bezier(0.2, 0.6, 0.3, 1);
+  --dur: 160ms;
+  --dur-slow: 240ms;
+
+  /* 默认：暗色纯黑星图终端 */
+  --bg: #050608;
+  --bg-elev: #0a0c10;
+  --chrome: rgba(7, 8, 10, 0.84);
+  --chrome-border: #1a1d24;
+  --surface: #0e1117;
+  --surface-2: #141820;
+  --surface-3: #1c212b;
+  --border: #1f242e;
+  --border-strong: #303744;
+
+  --text: #edf1f7;
+  --text-2: #b6c0cf;
+  --text-3: #7e889b;
+  --text-inv: #050608;
+  --hover: rgba(255, 255, 255, 0.055);
+  --scrim: rgba(4, 6, 10, 0.74);
+
+  /* 品牌红与中性强调 */
+  --brand: #e8485c;
+  --brand-strong: #f46072;
+  --brand-weak: rgba(232, 72, 92, 0.14);
+  --brand-bd: rgba(232, 72, 92, 0.36);
+  --on-brand: #ffffff;
+
+  --link: #60b0ff;
+  --link-hover: #94cbff;
+
+  /* 四大板块标识色（交易 / 盘面 / 研究 / 创作） */
+  --dom-trade: #58a6ff;
+  --dom-market: #f5ad38;
+  --dom-research: #be8cff;
+  --dom-create: #2dd4bf;
+
+  /* 语义色 */
+  --success: #28c78f;
+  --success-bg: rgba(40, 199, 143, 0.14);
+  --success-bd: rgba(40, 199, 143, 0.35);
+  --warning: #f2ae3d;
+  --warning-bg: rgba(242, 174, 61, 0.14);
+  --warning-bd: rgba(242, 174, 61, 0.35);
+  --error: #f25f6d;
+  --error-bg: rgba(242, 95, 109, 0.14);
+  --error-bd: rgba(242, 95, 109, 0.35);
+  --info: #58a6ff;
+  --info-bg: rgba(88, 166, 255, 0.14);
+  --info-bd: rgba(88, 166, 255, 0.35);
+
+  --gold: #f0be4f;
+  --silver: #b4bdcb;
+  --bronze: #d98b52;
+  --mk-orange: #fd8c4a;
+  --mk-rose: #f472b6;
+
+  /* 卡片内容角色底色（Card tone） */
+  --tint-primary-bg: rgba(232, 72, 92, 0.09);
+  --tint-primary-bd: rgba(232, 72, 92, 0.34);
+  --tint-primary-fg: #f46072;
+  --tint-info-bg: rgba(88, 166, 255, 0.08);
+  --tint-info-bd: rgba(88, 166, 255, 0.28);
+  --tint-info-fg: #6fb3ff;
+  --tint-calm-bg: rgba(45, 212, 191, 0.075);
+  --tint-calm-bd: rgba(45, 212, 191, 0.28);
+  --tint-calm-fg: #3fd8c4;
+  --tint-warn-bg: rgba(242, 174, 61, 0.085);
+  --tint-warn-bd: rgba(242, 174, 61, 0.32);
+  --tint-warn-fg: #f2ae3d;
+  --tint-ai-bg: rgba(190, 140, 255, 0.08);
+  --tint-ai-bd: rgba(190, 140, 255, 0.28);
+  --tint-ai-fg: #c49bff;
+  --tint-muted-bg: rgba(160, 170, 188, 0.06);
+  --tint-muted-bd: rgba(160, 170, 188, 0.22);
+  --tint-muted-fg: #a9b2c1;
+
+  /* 涨跌独立令牌 */
+  --c-red: #f25866;
+  --c-green: #26c48c;
+  --c-flat: #8f98a8;
+  --c-red-bg: rgba(242, 88, 102, 0.14);
+  --c-green-bg: rgba(38, 196, 140, 0.14);
+  --c-red-bd: rgba(242, 88, 102, 0.36);
+  --c-green-bd: rgba(38, 196, 140, 0.35);
+
+  /* 阴影与高光 */
+  --shadow-1: 0 1px 4px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-3: 0 24px 64px rgba(0, 0, 0, 0.65);
+  --card-inset: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+
+  /* 图表令牌 */
+  --chart-bg: #06080b;
+  --chart-grid: rgba(255, 255, 255, 0.055);
+  --chart-axis: #7e889b;
+  --chart-cross: rgba(220, 228, 240, 0.45);
+  --ma-1: #f2ae3d;
+  --ma-2: #be8cff;
+  --ma-3: #55bce8;
+  --chan-stroke: #5ea0f5;
+  --chan-segment: #eb6ca2;
+  --chan-center: rgba(190, 140, 255, 0.12);
+  --chan-center-line: rgba(190, 140, 255, 0.52);
+
+  /* 星图背景纹理 */
+  --grid-dot: rgba(255, 255, 255, 0.045);
+  --hero-glow-1: rgba(232, 72, 92, 0.13);
+  --hero-glow-2: rgba(88, 166, 255, 0.09);
+
+  color-scheme: dark;
+}
+
+/* 亮色主题（碳灰专业终端） */
+:root[data-theme="light"] {
+  --bg: #f2f4f8;
+  --bg-elev: #e9edf4;
+  --chrome: rgba(245, 247, 250, 0.88);
+  --chrome-border: #dce1ea;
+  --surface: #ffffff;
+  --surface-2: #f5f7fb;
+  --surface-3: #eaedf4;
+  --border: #dfe4ec;
+  --border-strong: #c5cedb;
+
+  --text: #141923;
+  --text-2: #3b4454;
+  --text-3: #646e80;
+  --text-inv: #ffffff;
+  --hover: rgba(20, 28, 42, 0.048);
+  --scrim: rgba(15, 18, 24, 0.48);
+
+  --brand: #cf233a;
+  --brand-strong: #ad192d;
+  --brand-weak: rgba(207, 35, 58, 0.085);
+  --brand-bd: rgba(207, 35, 58, 0.28);
+  --on-brand: #ffffff;
+
+  --link: #2563eb;
+  --link-hover: #1d4ed8;
+
+  --dom-trade: #2563eb;
+  --dom-market: #d97706;
+  --dom-research: #7c3aed;
+  --dom-create: #0d9488;
+
+  --success: #0f8a5f;
+  --success-bg: rgba(15, 138, 95, 0.1);
+  --success-bd: rgba(15, 138, 95, 0.28);
+  --warning: #b45309;
+  --warning-bg: rgba(245, 158, 11, 0.14);
+  --warning-bd: rgba(217, 119, 6, 0.32);
+  --error: #dc2638;
+  --error-bg: rgba(220, 38, 56, 0.095);
+  --error-bd: rgba(220, 38, 56, 0.28);
+  --info: #1d6ce0;
+  --info-bg: rgba(29, 108, 224, 0.1);
+  --info-bd: rgba(29, 108, 224, 0.28);
+
+  --gold: #c48a09;
+  --silver: #8a94a6;
+  --bronze: #b0672e;
+  --mk-orange: #e8590c;
+  --mk-rose: #db2777;
+
+  --tint-primary-bg: rgba(207, 35, 58, 0.05);
+  --tint-primary-bd: rgba(207, 35, 58, 0.24);
+  --tint-primary-fg: #cf233a;
+  --tint-info-bg: rgba(37, 99, 235, 0.05);
+  --tint-info-bd: rgba(37, 99, 235, 0.22);
+  --tint-info-fg: #2563eb;
+  --tint-calm-bg: rgba(13, 148, 136, 0.055);
+  --tint-calm-bd: rgba(13, 148, 136, 0.24);
+  --tint-calm-fg: #0d9488;
+  --tint-warn-bg: rgba(217, 119, 6, 0.065);
+  --tint-warn-bd: rgba(217, 119, 6, 0.28);
+  --tint-warn-fg: #b45309;
+  --tint-ai-bg: rgba(124, 58, 237, 0.05);
+  --tint-ai-bd: rgba(124, 58, 237, 0.22);
+  --tint-ai-fg: #7c3aed;
+  --tint-muted-bg: rgba(100, 116, 139, 0.06);
+  --tint-muted-bd: rgba(100, 116, 139, 0.2);
+  --tint-muted-fg: #546072;
+
+  --c-red: #d92338;
+  --c-green: #0d8c5d;
+  --c-flat: #687284;
+  --c-red-bg: rgba(217, 35, 56, 0.085);
+  --c-green-bg: rgba(13, 140, 93, 0.085);
+  --c-red-bd: rgba(217, 35, 56, 0.28);
+  --c-green-bd: rgba(13, 140, 93, 0.28);
+
+  --shadow-1: 0 1px 2px rgba(18, 25, 38, 0.05), 0 2px 8px rgba(18, 25, 38, 0.035);
+  --shadow-2: 0 8px 24px rgba(18, 25, 38, 0.1);
+  --shadow-3: 0 20px 48px rgba(18, 25, 38, 0.16);
+  --card-inset: none;
+
+  --chart-bg: #fbfcfe;
+  --chart-grid: rgba(20, 28, 42, 0.065);
+  --chart-axis: #646e80;
+  --chart-cross: rgba(20, 28, 42, 0.42);
+  --ma-1: #d97706;
+  --ma-2: #7c3aed;
+  --ma-3: #0284c7;
+  --chan-stroke: #2563eb;
+  --chan-segment: #c2185b;
+  --chan-center: rgba(124, 58, 237, 0.09);
+  --chan-center-line: rgba(124, 58, 237, 0.45);
+
+  --grid-dot: rgba(20, 28, 42, 0.055);
+  --hero-glow-1: rgba(207, 35, 58, 0.075);
+  --hero-glow-2: rgba(37, 99, 235, 0.06);
+
+  color-scheme: light;
+}
+
+/* 涨跌语义映射：默认红涨绿跌 */
+:root {
+  --rise: var(--c-red);
+  --fall: var(--c-green);
+  --flat: var(--c-flat);
+  --rise-bg: var(--c-red-bg);
+  --fall-bg: var(--c-green-bg);
+  --rise-bd: var(--c-red-bd);
+  --fall-bd: var(--c-green-bd);
+}
+:root[data-updown="green-up"] {
+  --rise: var(--c-green);
+  --fall: var(--c-red);
+  --rise-bg: var(--c-green-bg);
+  --fall-bg: var(--c-red-bg);
+  --rise-bd: var(--c-green-bd);
+  --fall-bd: var(--c-red-bd);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

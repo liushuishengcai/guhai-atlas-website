@@ -1,0 +1,15 @@
+services:
+  guhai-atlas-website:
+    image: nginx:alpine
+    container_name: guhai-atlas-website
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:8761:80"
+    volumes:
+      - ../:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 64M
