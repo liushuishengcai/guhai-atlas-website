@@ -526,6 +526,129 @@
         'PWA 仅缓存带版本号的页面外壳以实现秒开，所有行情与研究数据一律实时获取，绝不离线缓存旧行情。',
         '新版本发布时顶部会提示刷新，点一下即可平滑升级到最新版本。'
       ]
+    },
+    {
+      id: 'oss',
+      label: '开源版下载与使用',
+      badge: '本地免登录',
+      title: '股海星图开源版（Guhai Atlas OS）下载、建库与使用教程',
+      summary: '装在自己电脑上、只给自己用、不用登录的开源单机研究框架。个人数据全存本机，可完全独立使用，也可按需连接股海星图市场扩展生态。',
+      steps: [
+        {
+          title: '选择适合你系统的安装包：Windows / macOS / Docker / 源码',
+          path: 'GitHub Releases · GHCR 镜像 · 源码仓库',
+          text: 'Windows 用户直接下载 GuhaiAtlasOS-0.1.0-win64.zip 解压双击「股海星图.exe」；macOS 用户按芯片下载 Apple Silicon (arm64) 或 Intel (x86_64) 包解压双击「股海星图.app」；Linux / NAS 用户可直接 docker run 拉取 ghcr.io/liushuishengcai/guhai-atlas-os:latest；开发者也可克隆源码运行。'
+        },
+        {
+          title: '通过首次向导选择通达信目录并建立本地 K 线库',
+          path: '首次启动向导 · 自动检测通达信目录',
+          text: '首次启动会自动打开浏览器进入向导并在桌面创建快捷方式。先在通达信里完成「盘后数据下载」（日线，需看分钟线再下载 5 分钟线），随后在向导中自动查找或手动选择通达信目录并点击建库（全市场首次约 1 分钟）；若没有通达信，也可安装 CSV 等数据源插件建库。'
+        },
+        {
+          title: '日常看图、本地持仓、实时行情与手机局域网访问',
+          path: 'http://127.0.0.1:17800/ · 本机设置',
+          text: '所有持仓、观察池、台账与 K 线库均保存在本机 %LOCALAPPDATA%\\GuhaiAtlasOS，系统每日自动备份并支持一键导出迁移。盘中实时报价由本机直取（支持腾讯公开行情与通达信本地 TQ，可在「本机设置 → 实时行情」排序开关）；局域网访问默认打开，同 Wi-Fi 手机打开本机局域网地址并确认 6 位配对码即可使用。'
+        },
+        {
+          title: '本地自由创作、通达信内嵌与插件开发',
+          path: '策略与创作 · http://127.0.0.1:17800/tdx',
+          text: '本地支持不限次编写通达信子集公式指标、搭建积木策略并运行本地回测。在通达信定制版面的网页单元填入 http://127.0.0.1:17800/tdx?code=xxxxxx&sc=##SETCODE##&tdxbk=##tdxbk## 即可免登录双向联动看图；在「插件中心 → 我的」开启开发者模式后，可用 atlas-sdk 编写本地插件并热重载调试。'
+        },
+        {
+          title: '按需连接股海星图市场（完全可选）',
+          path: '本机设置 → 连接市场 · https://gp.guhaivip.com',
+          text: '开源版默认市场地址为空、不自动连网，你可以一直离线/本地使用。如需下载公开作品与官方签名插件、调用缠论/摩尔等云端远程算法、订阅 14:30 策略信号或发布本机作品，在「本机设置 → 连接市场」填入市场地址 https://gp.guhaivip.com，用已登录账号的手机扫码或输入配对码授权即可，本地全程不触碰账号密码。'
+        }
+      ],
+      tips: [
+        '开源版默认不内置市场地址，是否连接 https://gp.guhaivip.com 完全由你自主决定，已连接设备也可随时一键解绑或吊销。',
+        'macOS 首次打开若系统提示「无法验证开发者」，请右键点击「股海星图.app」选择「打开」，或在终端执行 xattr -cr "股海星图.app" 后再双击启动；停止服务双击「停止股海星图.command」。',
+        'Windows 升级只需在托盘退出后覆盖解压新包，数据目录不受影响；Docker/NAS 部署只需挂载 /data 卷即可持久化全部数据。'
+      ]
+    }
+  ];
+
+  // 开源版下载卡片与安装步骤
+  var OSS_DOWNLOADS = [
+    {
+      id: 'portable',
+      badge: 'Windows · 推荐',
+      badgeCls: 'tag-brand',
+      title: 'Windows 64 位免安装包（v0.1.0）',
+      meta: '内嵌 Python 3.12 + 依赖 + 完整前端 · 无需配置环境',
+      filename: 'GuhaiAtlasOS-0.1.0-win64.zip',
+      href: 'https://github.com/liushuishengcai/guhai-atlas-os/releases/latest/download/GuhaiAtlasOS-0.1.0-win64.zip',
+      secondaryHref: 'https://github.com/liushuishengcai/guhai-atlas-os/releases/latest',
+      secondaryLabel: '查看 Release 说明',
+      btnLabel: '下载 Windows 包',
+      desc: '下载解压后双击「股海星图.exe」即可运行，支持右下角托盘常驻、桌面快捷方式、通达信目录自动检测、开机自启开关与一键卸载（可选保留数据）。'
+    },
+    {
+      id: 'macos',
+      badge: 'macOS · 免安装 .app',
+      badgeCls: 'tag-calm',
+      title: 'macOS 免安装包（Apple Silicon / Intel）',
+      meta: '独立 .app 应用包 · 内嵌 Python 3.12 + 前端 · 支持 M 系列与 Intel',
+      filename: 'GuhaiAtlasOS-0.1.0-macos-arm64.zip',
+      href: 'https://github.com/liushuishengcai/guhai-atlas-os/releases/latest/download/GuhaiAtlasOS-0.1.0-macos-arm64.zip',
+      secondaryHref: 'https://github.com/liushuishengcai/guhai-atlas-os/releases/latest/download/GuhaiAtlasOS-0.1.0-macos-x86_64.zip',
+      secondaryLabel: 'Intel Mac (x86_64) 下载',
+      btnLabel: 'Apple Silicon (M1-M4)',
+      desc: '解压后双击「股海星图.app」即可在浏览器启动（首次如提示未签名可右键→打开，或执行 xattr -cr），附带「停止股海星图.command」一键退出。'
+    },
+    {
+      id: 'docker',
+      badge: 'Docker · amd64 / arm64',
+      badgeCls: 'tag-info',
+      title: 'Docker 镜像（Linux / NAS / 跨平台）',
+      meta: 'ghcr.io/liushuishengcai/guhai-atlas-os:latest · 支持群晖 / 飞牛 / 服务器',
+      filename: 'docker-compose.yml',
+      href: 'https://github.com/liushuishengcai/guhai-atlas-os/blob/main/docker-compose.yml',
+      secondaryHref: 'https://github.com/liushuishengcai/guhai-atlas-os/pkgs/container/guhai-atlas-os',
+      secondaryLabel: '查看 GHCR 镜像页',
+      btnLabel: '查看 Compose 配置',
+      desc: '单容器内置后端与前端，挂载 /data 卷即可持久化全部持仓、K 线库与备份；支持只读挂载通达信数据目录与 NAS 局域网访问环境变量。'
+    },
+    {
+      id: 'source',
+      badge: 'AGPL-3.0 + 插件例外',
+      badgeCls: 'tag-info',
+      title: 'GitHub 开源仓库（源码与插件 SDK）',
+      meta: 'atlas-core · atlas-os · atlas-sdk · web · 4 款 MIT 示例插件',
+      filename: 'liushuishengcai/guhai-atlas-os',
+      href: 'https://github.com/liushuishengcai/guhai-atlas-os',
+      secondaryHref: 'https://github.com/liushuishengcai/guhai-atlas-os/blob/main/docs/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3.md',
+      secondaryLabel: '插件开发文档',
+      btnLabel: '访问 GitHub 仓库',
+      desc: '完整开源本地运行时、公式与回测引擎、前端双目标源码及 atlas-sdk 插件脚手架；遵循插件例外条款，独立插件可自由选择任意开源或闭源协议。'
+    }
+  ];
+
+  var OSS_STEPS = [
+    {
+      num: '01',
+      title: '按系统下载安装包或拉取 Docker 镜像',
+      desc: 'Windows 解压双击「股海星图.exe」；macOS 解压双击「股海星图.app」（首次右键→打开）；Linux / NAS 运行 docker compose up -d 拉取 ghcr.io/liushuishengcai/guhai-atlas-os:latest。'
+    },
+    {
+      num: '02',
+      title: '按首次向导选择通达信目录并建库',
+      desc: '先在通达信完成「盘后数据下载」，向导会自动扫描电脑上的通达信目录（也可手动选或改用插件数据源），点击建库约 1 分钟完成。'
+    },
+    {
+      num: '03',
+      title: '免登录使用 K 线、持仓、选股与本地回测',
+      desc: '浏览器自动打开 http://127.0.0.1:17800/，无需登录即可管理本机持仓/观察池/台账、编写公式指标与积木策略并无限次本地回测。'
+    },
+    {
+      num: '04',
+      title: '通达信内嵌联动与手机局域网配对',
+      desc: '通达信网页单元填入 http://127.0.0.1:17800/tdx?code=xxxxxx&sc=##SETCODE##&tdxbk=##tdxbk## 即可联动；同 Wi-Fi 手机打开本机局域网地址确认 6 位配对码即可同步看盘。'
+    },
+    {
+      num: '05',
+      title: '按需连接股海星图市场（可选）',
+      desc: '开源版默认市场地址为空。如需使用市场插件、远程算法或订阅策略，进入「本机设置 → 连接市场」手动填入 https://gp.guhaivip.com 并扫码授权即可。'
     }
   ];
 
@@ -650,6 +773,14 @@
       a: '只看近一两年行情容易陷入局部过拟合。股海星图内置 2005 年起含 314 只已退市股票的完整日线面板库，自动按上证指数 20% 规则拆分牛市、熊市、震荡与 4 大历史压力区间；并统一采用每个交易日 14:30 先卖后买当天成交的规则，使历史回测与上架后的实盘模拟账本口径一致、可对照验证。'
     },
     {
+      q: '股海星图网页版（云端）和开源版（Guhai Atlas OS）有什么区别？我该怎么选？',
+      a: '网页版（https://gp.guhaivip.com）开箱即用，无需本地维护行情数据，多端自动云同步；开源版（Guhai Atlas OS）装在你自己的电脑上、无需登录、持仓和策略等个人数据全部只存本机，读通达信本地盘后数据并支持无限次本地回测与自由编写本地插件。两者共用同一套界面与扩展点，开源版还支持按需连接市场使用云端远程插件与策略订阅。'
+    },
+    {
+      q: '开源版一定要连接股海星图市场吗？个人持仓数据会上传吗？',
+      a: '不需要。开源版默认市场地址留空、不自动联网，所有本地功能（K 线、持仓、观察池、台账、公式、积木策略、本地回测与本地插件）均可完全独立使用。是否填写 https://gp.guhaivip.com 连接市场完全由你决定；个人数据始终保存在本机，仅在你主动调用声明需要持仓字段的远程插件并确认授权时，才会临时附带对应字段用于当次计算。'
+    },
+    {
       q: '股海星图支持绑定券商实盘自动下单吗？',
       a: '不支持。股海星图定位于「投资研究工具与算法运行平台」，不接入任何券商实盘交易通道，不代用户下单。所有策略账本、买卖点标注与诊断结果仅作研究记录与算法验证参考，投资决策与交易执行完全由用户自主完成。'
     }
@@ -716,6 +847,8 @@
     PLUGINS: PLUGINS,
     MARKET_PHASES: MARKET_PHASES,
     GUIDES: GUIDES,
+    OSS_DOWNLOADS: OSS_DOWNLOADS,
+    OSS_STEPS: OSS_STEPS,
     TDX_LAYOUT_FILES: TDX_LAYOUT_FILES,
     TDX_LAYOUT_UNITS: TDX_LAYOUT_UNITS,
     TDX_IMPORT_STEPS: TDX_IMPORT_STEPS,

@@ -59,6 +59,17 @@ const jsonLd = {
       }))
     },
     {
+      '@type': 'HowTo',
+      name: '股海星图开源版（Guhai Atlas OS）下载与安装教程',
+      description: '下载 Windows 64 位免安装包 GuhaiAtlasOS-0.1.0-win64.zip，解压后双击股海星图.exe 启动并完成通达信本地建库与可选市场连接。',
+      step: DATA.OSS_STEPS.map((st, idx) => ({
+        '@type': 'HowToStep',
+        position: idx + 1,
+        name: st.title,
+        text: st.desc
+      }))
+    },
+    {
       '@type': 'FAQPage',
       mainEntity: DATA.FAQS.map((f) => ({
         '@type': 'Question',
@@ -102,6 +113,14 @@ const tdxParamsHtml = DATA.TDX_PARAMS.map((row) =>
   `<tr><td class="tnum" style="color:var(--link);font-weight:600;">${esc(row.param)}</td><td class="desc-cell">${esc(row.desc)}</td></tr>`
 ).join('');
 
+const ossDlHtml = DATA.OSS_DOWNLOADS.map((item) =>
+  `<article class="tdx-dl-card${item.id === 'portable' ? ' primary' : ''}"><div><div class="tdx-dl-top"><div><h3>${esc(item.title)}</h3><div class="tdx-dl-meta">${esc(item.meta)}</div></div><span class="tag ${item.badgeCls}">${esc(item.badge)}</span></div><p>${esc(item.desc)}</p></div><div class="tdx-dl-actions"><a class="tdx-dl-file" href="${esc(item.secondaryHref)}" target="_blank" rel="noopener" style="text-decoration:underline;">${esc(item.secondaryLabel)} →</a><a class="btn ${item.id === 'portable' ? 'btn-primary' : ''} btn-sm" href="${esc(item.href)}" target="_blank" rel="noopener"><span>${esc(item.btnLabel)}</span></a></div></article>`
+).join('');
+
+const ossStepsHtml = DATA.OSS_STEPS.map((st) =>
+  `<div class="tdx-step-row"><span class="tdx-step-badge">${esc(st.num)}</span><div><h4>${esc(st.title)}</h4><p>${esc(st.desc)}</p></div></div>`
+).join('');
+
 const faqHtml = DATA.FAQS.map((item, idx) =>
   `<div class="faq-item${idx === 0 ? ' open' : ''}"><button type="button" class="faq-q" aria-expanded="${idx === 0 ? 'true' : 'false'}"><span>${esc(item.q)}</span></button><div class="faq-a">${esc(item.a)}</div></div>`
 ).join('');
@@ -120,6 +139,8 @@ html = replaceInsideTag(html, 'tdxDownloadGrid', tdxDlHtml);
 html = replaceInsideTag(html, 'tdxUnitsGroups', tdxUnitsHtml);
 html = replaceInsideTag(html, 'tdxImportStepsList', tdxImportHtml);
 html = replaceInsideTag(html, 'tdxParamsBody', tdxParamsHtml);
+html = replaceInsideTag(html, 'ossDownloadGrid', ossDlHtml);
+html = replaceInsideTag(html, 'ossStepsList', ossStepsHtml);
 html = replaceInsideTag(html, 'faqList', faqHtml);
 
 fs.writeFileSync(htmlPath, html, 'utf-8');

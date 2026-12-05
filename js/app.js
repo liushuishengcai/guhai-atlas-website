@@ -425,7 +425,9 @@
 
   // ==================== 通达信内嵌教程、版面下载与网址生成器 ====================
   function buildTdxUrl() {
-    var origin = 'https://' + (tdxState.host || 'tr.guhaivip.com');
+    var host = tdxState.host || 'tr.guhaivip.com';
+    var proto = /^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host) ? 'http://' : 'https://';
+    var origin = proto + host;
     if (tdxState.mode === 'full') {
       return origin + '/';
     }
@@ -448,13 +450,20 @@
     var pGroup = $('#tdxPeriodGroup');
     var tGroup = $('#tdxThemeGroup');
     var isFull = tdxState.mode === 'full';
+    var isLocal = /^(127\.0\.0\.1|localhost)(:\d+)?$/.test(tdxState.host || '');
     if (pGroup) pGroup.classList.toggle('disabled', isFull);
     if (tGroup) tGroup.classList.toggle('disabled', isFull);
     if (out) out.textContent = buildTdxUrl();
     if (hint) {
-      hint.textContent = isFull
-        ? '当前为完整工作台模式：适合较大窗格查看今日决策、持仓、观察池与选股，支持点击标的反向跳回通达信。'
-        : '当前为轻量单图模式：只加载 K 线与你账号里开启的算法图层，通达信切换股票时 ≤ 1 秒极速出图，不闪出多余外壳。';
+      if (isLocal) {
+        hint.textContent = isFull
+          ? '当前为本机开源版完整工作台模式：直连你电脑运行的 Guhai Atlas OS（默认端口 17800），无需登录。'
+          : '当前为本机开源版轻量单图模式：直连你电脑运行的 Guhai Atlas OS（默认端口 17800），无需登录，读本机 K 线库与已装图层。';
+      } else {
+        hint.textContent = isFull
+          ? '当前为完整工作台模式：适合较大窗格查看今日决策、持仓、观察池与选股，支持点击标的反向跳回通达信。'
+          : '当前为轻量单图模式：只加载 K 线与你账号里开启的算法图层，通达信切换股票时 ≤ 1 秒极速出图，不闪出多余外壳。';
+      }
     }
   }
 
@@ -610,6 +619,50 @@
     updateTdxBuilder();
   }
 
+  // ==================== 开源版下载与步骤 ====================
+  function renderOssSection() {
+    var dlGrid = $('#ossDownloadGrid');
+    if (dlGrid && DATA.OSS_DOWNLOADS) {
+      dlGrid.innerHTML = DATA.OSS_DOWNLOADS.map(function (item) {
+        return (
+          '<article class="tdx-dl-card' + (item.id === 'portable' ? ' primary' : '') + '">' +
+            '<div>' +
+              '<div class="tdx-dl-top">' +
+                '<div>' +
+                  '<h3>' + escapeHtml(item.title) + '</h3>' +
+                  '<div class="tdx-dl-meta">' + escapeHtml(item.meta) + '</div>' +
+                '</div>' +
+                '<span class="tag ' + item.badgeCls + '">' + escapeHtml(item.badge) + '</span>' +
+              '</div>' +
+              '<p>' + escapeHtml(item.desc) + '</p>' +
+            '</div>' +
+            '<div class="tdx-dl-actions">' +
+              '<a class="tdx-dl-file" href="' + escapeHtml(item.secondaryHref) + '" target="_blank" rel="noopener" style="text-decoration:underline;">' + escapeHtml(item.secondaryLabel) + ' →</a>' +
+              '<a class="btn ' + (item.id === 'portable' ? 'btn-primary' : '') + ' btn-sm" href="' + escapeHtml(item.href) + '" target="_blank" rel="noopener">' +
+                '<span>' + escapeHtml(item.btnLabel) + '</span>' +
+              '</a>' +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+    }
+
+    var stepsWrap = $('#ossStepsList');
+    if (stepsWrap && DATA.OSS_STEPS) {
+      stepsWrap.innerHTML = DATA.OSS_STEPS.map(function (st) {
+        return (
+          '<div class="tdx-step-row">' +
+            '<span class="tdx-step-badge">' + escapeHtml(st.num) + '</span>' +
+            '<div>' +
+              '<h4>' + escapeHtml(st.title) + '</h4>' +
+              '<p>' + escapeHtml(st.desc) + '</p>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+  }
+
   // ==================== FAQ 折叠 ====================
   function renderFaqs() {
     var wrap = $('#faqList');
@@ -654,6 +707,7 @@
     renderMarketPhases();
     renderGuide();
     initTdxGuide();
+    renderOssSection();
     renderFaqs();
   });
 })(window);
