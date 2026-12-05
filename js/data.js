@@ -536,8 +536,8 @@
       steps: [
         {
           title: '选择适合你系统的安装包：Windows / macOS / Docker / 源码',
-          path: 'GitHub Releases · GHCR 镜像 · 源码仓库',
-          text: 'Windows 用户直接下载 GuhaiAtlasOS-0.1.0-win64.zip 解压双击「股海星图.exe」；macOS 用户按芯片下载 Apple Silicon (arm64) 或 Intel (x86_64) 包解压双击「股海星图.app」；Linux / NAS 用户可直接 docker run 拉取 ghcr.io/liushuishengcai/guhai-atlas-os:latest；开发者也可克隆源码运行。'
+          path: 'GitHub Releases · Gitee 码云镜像 · GHCR',
+          text: 'Windows 用户直接下载 GuhaiAtlasOS-0.1.0-win64.zip 解压双击「股海星图.exe」；macOS 用户按芯片下载 Apple Silicon (arm64) 或 Intel (x86_64) 包解压双击「股海星图.app」；Linux / NAS 用户可直接 docker run 拉取 ghcr.io/liushuishengcai/guhai-atlas-os:latest；国内用户也可通过 Gitee 码云镜像（gitee.com/liushuishengcai/guhai-atlas-os）克隆源码。'
         },
         {
           title: '通过首次向导选择通达信目录并建立本地 K 线库',
@@ -613,14 +613,14 @@
       id: 'source',
       badge: 'AGPL-3.0 + 插件例外',
       badgeCls: 'tag-info',
-      title: 'GitHub 开源仓库（源码与插件 SDK）',
+      title: '开源代码仓库（GitHub / Gitee 码云镜像）',
       meta: 'atlas-core · atlas-os · atlas-sdk · web · 4 款 MIT 示例插件',
       filename: 'liushuishengcai/guhai-atlas-os',
       href: 'https://github.com/liushuishengcai/guhai-atlas-os',
-      secondaryHref: 'https://github.com/liushuishengcai/guhai-atlas-os/blob/main/docs/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3.md',
-      secondaryLabel: '插件开发文档',
+      secondaryHref: 'https://gitee.com/liushuishengcai/guhai-atlas-os',
+      secondaryLabel: 'Gitee 码云国内镜像',
       btnLabel: '访问 GitHub 仓库',
-      desc: '完整开源本地运行时、公式与回测引擎、前端双目标源码及 atlas-sdk 插件脚手架；遵循插件例外条款，独立插件可自由选择任意开源或闭源协议。'
+      desc: '完整开源本地运行时、公式与回测引擎、前端双目标源码及 atlas-sdk 插件脚手架；国内用户可直接从 Gitee 码云高速拉取源码，独立插件可自由选择任意协议。'
     }
   ];
 
