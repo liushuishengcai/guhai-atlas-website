@@ -21,11 +21,29 @@ function esc(str) {
 }
 
 function replaceInsideTag(html, id, innerHtml) {
-  const re = new RegExp(`(<([a-zA-Z0-9]+)[^>]*\\bid="${id}"[^>]*>)[\\s\\S]*?(<\\/\\2>)`);
-  if (!re.test(html)) {
+  const openRe = new RegExp(`<([a-zA-Z0-9]+)[^>]*\\bid="${id}"[^>]*>`);
+  const m = openRe.exec(html);
+  if (!m) {
     throw new Error(`未在 index.html 找到 id="${id}" 的容器`);
   }
-  return html.replace(re, `$1${innerHtml}$3`);
+  const tag = m[1];
+  const openStart = m.index;
+  const contentStart = openStart + m[0].length;
+  const tagRe = new RegExp(`<(\\/)?${tag}\\b[^>]*>`, 'gi');
+  tagRe.lastIndex = contentStart;
+  let depth = 1;
+  let tm;
+  while ((tm = tagRe.exec(html)) !== null) {
+    if (tm[1]) {
+      depth -= 1;
+      if (depth === 0) {
+        return html.slice(0, contentStart) + innerHtml + html.slice(tm.index);
+      }
+    } else if (!tm[0].endsWith('/>')) {
+      depth += 1;
+    }
+  }
+  throw new Error(`未找到 id="${id}" 的闭合标签 </${tag}>`);
 }
 
 // 1. 生成 JSON-LD 结构化数据（SoftwareApplication + HowTo + FAQPage）
